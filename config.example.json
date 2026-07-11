@@ -1,0 +1,19 @@
+{
+  "bio": "A short professional bio describing who you are and the topics you post about. This is sent to the model as context so generated posts sound like you.",
+  "gpt_preamble": "You will create an informative, engaging, and professional LinkedIn post. Keep the tone approachable yet expert-driven, use emoji sparingly, and end with a call to action.",
+  "gpt_token_limit": 400,
+  "open_ai_api_key": "sk-your-openai-api-key-here",
+  "cookies": {
+    "JSESSIONID": "your-linkedin-jsessionid-cookie",
+    "li_at": "your-linkedin-li_at-cookie"
+  },
+  "hour_interval": 24,
+  "random_hour_offset": 3,
+  "random_min_offset": 25,
+  "num_recent_posts": 0,
+  "scrape_char_limit": 4000,
+  "websites": [
+    "https://example.com/some-article",
+    "https://news.ycombinator.com/rss"
+  ]
+}
