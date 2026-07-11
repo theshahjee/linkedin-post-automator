@@ -1,0 +1,22 @@
+[project]
+name = "linkedin-post-automator"
+version = "1.1.0"
+description = "Automatically generate and publish professional LinkedIn posts on a schedule using OpenAI and web/RSS sourcing."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+    { name = "Abdullah Mughees" },
+]
+keywords = ["linkedin", "automation", "openai", "gpt", "content-generation", "rss"]
+dependencies = [
+    "openai==1.73.0",
+    "beautifulsoup4",
+    "requests",
+    "schedule",
+    "feedparser",
+]
+
+[project.urls]
+Homepage = "https://abdullah-mughees.vercel.app"
+Repository = "https://github.com/theshahjee/linkedin-post-automator"
